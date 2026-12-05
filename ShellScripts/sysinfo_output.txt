@@ -1,0 +1,28 @@
+======================================
+         SYSTEM INFORMATION
+======================================
+Name: SHOAIB AHMAD
+Roll Number: 2601010052
+Date: 5/12/2026
+
+CPU INFORMATION
+--------------------------------------
+CPU Model:
+Number of CPU Cores:
+12
+
+MEMORY INFORMATION
+--------------------------------------
+Total Memory: 7.5Gi
+Used Memory: 588Mi
+
+TOP 3 CPU-CONSUMING PROCESSES
+--------------------------------------
+    PID COMMAND         %CPU
+      1 systemd          0.1
+     86 systemd-udevd    0.0
+    152 networkd-dispat  0.0
+
+======================================
+Report generated successfully.
+======================================
